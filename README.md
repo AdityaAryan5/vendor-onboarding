@@ -12,7 +12,7 @@ Accord accepts company details and PDF documents, reads the evidence, applies po
 - **Demo video (maximum 5 minutes):** https://drive.google.com/drive/folders/1f-ANG5YSioPeM2kwceCZ1AosQskkGQSq?usp=sharing
 - **Source code:** [GitHub repository](https://github.com/AdityaAryan5/vendor-onboarding)
 
-> Replace the two placeholders before submitting. Check that the application and video open without requesting access.
+
 
 ## Supported scope
 
